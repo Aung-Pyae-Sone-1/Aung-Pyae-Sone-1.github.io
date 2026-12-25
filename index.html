@@ -124,19 +124,19 @@
       <article id="monitoring" class="stage" style="--h:250">
         <figure class="panel flow" id="flow">
           <div class="servers"><span>Web 1</span><span>Web 2</span><span>Web 3</span></div>
-          <div class="lane"><span>Logs</span><div class="mine">Alloy</div><i></i><div class="mine">Loki</div><i></i><div class="mine">Grafana</div></div>
-          <div class="lane alarm"><span>Health</span><div>Agent</div><i></i><div>Zabbix</div><i></i><div>Email</div></div>
+          <div class="lane"><span>Logs</span><div class="mine">Alloy</div><i></i><div>Loki</div><i></i><div class="mine">Grafana</div></div>
+          <div class="lane alarm"><span>Health</span><div class="mine">Agent</div><i></i><div class="mine">Zabbix</div><i></i><div>Email</div></div>
           <div class="try">
             <button type="button" class="btn" id="break"><svg><use href="#i-bolt"/></svg>Break a server</button>
-            <p id="flow-text" aria-live="polite">The filled boxes are the log pipeline I built.</p>
+            <p id="flow-text" aria-live="polite">The filled boxes are the parts I worked on.</p>
           </div>
         </figure>
         <h3>Monitoring and alerting system</h3>
         <p class="what">Watches a group of Linux servers, keeps all their logs in one place, and emails the team within about a minute when something goes wrong.</p>
-        <p><b>My part</b> The whole log pipeline, the network and disk alerts, and the overview dashboard. We tested all 11 alerts by breaking the servers on purpose and checking that the email arrived.</p>
+        <p><b>My part</b> I connected to one of the team's virtual machines through Tailscale and set up Zabbix and Alloy on it. I also configured the network and disk alerts and worked on setting up the Grafana dashboards. Then I tested all 11 alerts by breaking the servers on purpose and checking that the email arrived, and fixed the errors I found.</p>
         <p><b>What I learnt</b> How to monitor servers end to end, and how central logs and alerts help catch failures and suspicious activity early.</p>
-        <ul class="tags"><li>Ubuntu</li><li>Zabbix</li><li>Loki</li><li>Grafana</li><li>Tailscale</li><li>Bash</li></ul>
-        <p class="note">Group project, Practice of System Administration</p>
+        <ul class="tags"><li>Ubuntu</li><li>Zabbix</li><li>Alloy</li><li>Loki</li><li>Grafana</li><li>Tailscale</li><li>Bash</li></ul>
+        <p class="note">Team of four, Practice of System Administration course</p>
       </article>
 
       <article id="nhis" class="stage" style="--h:5">
