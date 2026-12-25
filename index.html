@@ -133,7 +133,7 @@
         </figure>
         <h3>Monitoring and alerting system</h3>
         <p class="what">Watches a group of Linux servers, keeps all their logs in one place, and emails the team within about a minute when something goes wrong.</p>
-        <p><b>My part</b> I connected to one of the team's virtual machines through Tailscale and set up Zabbix and Alloy on it. I also configured the network and disk alerts and worked on setting up the Grafana dashboards. Then I tested all 11 alerts by breaking the servers on purpose and checking that the email arrived, and fixed the errors I found.</p>
+        <p><b>My part</b> I connected to one of the team's virtual machines through Tailscale and set up Zabbix and Alloy on it. I got its logging working end to end: login, system and Nginx logs go through Alloy to Loki and show up in Grafana. I also configured the network and disk alerts and worked on setting up the Grafana dashboards. Then I tested all 11 alerts by breaking the servers on purpose and checking that the email arrived, and fixed the errors I found.</p>
         <p><b>What I learnt</b> How to monitor servers end to end, and how central logs and alerts help catch failures and suspicious activity early.</p>
         <ul class="tags"><li>Ubuntu</li><li>Zabbix</li><li>Alloy</li><li>Loki</li><li>Grafana</li><li>Tailscale</li><li>Bash</li></ul>
         <p class="note">Team of four, Practice of System Administration course</p>
